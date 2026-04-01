@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database Name="S_DB" Class="DDDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="WebSettings" ConnectionString="Data Source=.\SQLEXPRESS;AttachDbFilename=|DataDirectory|\S_DB.mdf;Integrated Security=True;User Instance=True" SettingsObjectName="System.Configuration.ConfigurationManager.ConnectionStrings" SettingsPropertyName="S_DBConnectionString" Provider="System.Data.SqlClient" />
+  <Function Name="dbo.AddAchievement" Method="AddAchievement">
+    <Parameter Name="Achievement_Year" Parameter="achievement_Year" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Achievement_Caption" Parameter="achievement_Caption" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Photo_Name" Parameter="photo_Name" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Photo" Parameter="photo" Type="System.Data.Linq.Binary" DbType="Image" />
+    <Parameter Name="Type" Parameter="type" Type="System.String" DbType="VarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.AddAlbum" Method="AddAlbum">
+    <Parameter Name="Album_Caption" Parameter="album_Caption" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Album_Order" Parameter="album_Order" Type="System.Int32" DbType="Int" />
+    <Parameter Name="AID" Parameter="aID" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.AddAlbumImage" Method="AddAlbumImage">
+    <Parameter Name="Album_ID" Parameter="album_ID" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Image_Order" Parameter="image_Order" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Album_Image" Parameter="album_Image" Type="System.Data.Linq.Binary" DbType="Image" />
+    <Parameter Name="Image_Caption" Parameter="image_Caption" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Is_Album_Cover" Parameter="is_Album_Cover" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="ID" Parameter="iD" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.ChangePassword" Method="ChangePassword">
+    <Parameter Name="Password" Parameter="password" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="username" Type="System.String" DbType="VarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.CreateUser" Method="CreateUser">
+    <Parameter Name="username" Type="System.String" DbType="VarChar(MAX)" />
+    <Parameter Name="Password" Parameter="password" Type="System.String" DbType="VarChar(MAX)" />
+    <Parameter Name="Email" Parameter="email" Type="System.String" DbType="VarChar(MAX)" />
+    <Parameter Name="contact" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="address" Type="System.String" DbType="VarChar(MAX)" />
+    <Parameter Name="name" Type="System.String" DbType="VarChar(MAX)" />
+    <Parameter Name="sex" Type="System.String" DbType="VarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.DeleteAlbumANDImage" Method="DeleteAlbumANDImage">
+    <Parameter Name="Album_ID" Parameter="album_ID" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.News" Method="News">
+    <Parameter Name="Heading" Parameter="heading" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="News_Detail" Parameter="news_Detail" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Photo_name" Parameter="photo_name" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Photo" Parameter="photo" Type="System.Data.Linq.Binary" DbType="Image" />
+    <Parameter Name="Type" Parameter="type" Type="System.String" DbType="VarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.AddDaanData" Method="AddDaanData">
+    <Parameter Name="DaanData_Name" Parameter="daanData_Name" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Email" Parameter="email" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="City" Parameter="city" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Contact" Parameter="contact" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Address" Parameter="address" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.AddMembershiform" Method="AddMembershiform">
+    <Parameter Name="Applicant_Name" Parameter="applicant_Name" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Fathers_Name" Parameter="fathers_Name" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Age" Parameter="age" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Education" Parameter="education" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Blood_Group" Parameter="blood_Group" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Address" Parameter="address" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Tehsil" Parameter="tehsil" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="District" Parameter="district" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Donation_Amt" Parameter="donation_Amt" Type="System.Double" DbType="Float" />
+    <Parameter Name="Business" Parameter="business" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Monthly_Income" Parameter="monthly_Income" Type="System.Double" DbType="Float" />
+    <Parameter Name="RegDate" Parameter="regDate" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Mobile_No" Parameter="mobile_No" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Email" Parameter="email" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Photo" Parameter="photo" Type="System.Data.Linq.Binary" DbType="Image" />
+    <Parameter Name="Type" Parameter="type" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="SigPhoto" Parameter="sigPhoto" Type="System.Data.Linq.Binary" DbType="Image" />
+    <Parameter Name="SigType" Parameter="sigType" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Terms" Parameter="terms" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.savevedio" Method="savevedio">
+    <Parameter Name="rank" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Ved_Heading" Parameter="ved_Heading" Type="System.String" DbType="NVarChar(1500)" />
+    <Parameter Name="Ved_Url" Parameter="ved_Url" Type="System.String" DbType="NVarChar(1500)" />
+    <Parameter Name="Ved_Des" Parameter="ved_Des" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Ved_Date" Parameter="ved_Date" Type="System.DateTime" DbType="DateTime" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.AddYuvakUvati" Method="AddYuvakUvati">
+    <Parameter Name="U_Name" Parameter="u_Name" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Dob" Parameter="dob" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="DobPlace" Parameter="dobPlace" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Ban" Parameter="ban" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Koti" Parameter="koti" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Height" Parameter="height" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Weight" Parameter="weight" Type="System.String" DbType="VarChar(10)" />
+    <Parameter Name="color" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Education" Parameter="education" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="BusinessAddress" Parameter="businessAddress" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="ServiceCompany" Parameter="serviceCompany" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="post" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Brother" Parameter="brother" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="MStatus2" Parameter="mStatus2" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Syster" Parameter="syster" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="MarriStatus" Parameter="marriStatus" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="F_Name" Parameter="f_Name" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="F_Business" Parameter="f_Business" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="M_Name" Parameter="m_Name" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="ResiAddress" Parameter="resiAddress" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Tehsil" Parameter="tehsil" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="District" Parameter="district" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Aadhar" Parameter="aadhar" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Mobile" Parameter="mobile" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Photo" Parameter="photo" Type="System.Data.Linq.Binary" DbType="Image" />
+    <Parameter Name="pType" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="Signature" Parameter="signature" Type="System.Data.Linq.Binary" DbType="Image" />
+    <Parameter Name="sigType" Type="System.String" DbType="VarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+</Database>
