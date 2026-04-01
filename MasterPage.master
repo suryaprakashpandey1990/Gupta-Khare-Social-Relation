@@ -1,0 +1,175 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>&#2358;&#2381;&#2352;&#2368; &#2326;&#2352;&#2375; &#2357;&#2376;&#2358;&#2381;&#8205;&#2351; गुप्‍ता &#2360;&#2350;&#2366;&#2332; &#2352;&#2368;&#2357;&#2366;  Shri Khare Vaishya Gupta Samaj Rewa, MP, INDIA</title>
+<meta name="description" content="" />
+<meta name="keywords" content="Shri Khare Vaishya Gupta Samaj Rewa, MP, INDIA, Vaishya samaj, gupta samaj, khare samaj, gupta samaj rewa mp, gupta rewa, vaishya rewa" />
+<meta name="distribution" content="Global">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" type="text/css" href="./css/main.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="./css/jquery.bxslider.css">
+<link rel="stylesheet" href="./css/slicknav.css">
+<script type="text/javascript" async="" src="./js/ga.js"></script>
+<script src="./js/jquery.js" type="text/javascript"></script>
+<!-- -->
+<script src="js/jquery.js"></script>
+<script type="text/javascript">
+if (document.layers) {
+    //Capture the MouseDown event.
+    document.captureEvents(Event.MOUSEDOWN);
+ 
+    //Disable the OnMouseDown event handler.
+    document.onmousedown = function () {
+        return false;
+    };
+}
+else {
+    //Disable the OnMouseUp event handler.
+    document.onmouseup = function (e) {
+        if (e != null && e.type == "mouseup") {
+            //Check the Mouse Button which is clicked.
+            if (e.which == 2 || e.which == 3) {
+                //If the Button is middle or right then disable.
+                return false;
+            }
+        }
+    };
+}
+ 
+//Disable the Context Menu event.
+document.oncontextmenu = function () {
+    return false;
+};
+</script>
+<!-- -->
+</head>
+<body>
+<div class="conatainer">
+  <div id="top" background-image: url("./images/bg-top.jpg");
+>
+    <div class="logo"><a href="#"><img src="./images/shri-khare-vaish-gupta-samaj-logo.png">&nbsp; &#2358;&#2381;&#2352;&#2368; &#2326;&#2352;&#2375; &#2357;&#2376;&#2358;&#2381;&#8205;&#2351; 
+        गुप्ता &#2360;&#2350;&#2366;&#2332; &#2352;&#2368;&#2357;&#2366; &#2350;0&#2346;&#2381;&#2352;0 </a></div>
+    <div class="Contanct"><span>Email-<a href="mailto:info@shrivaishyagupta.com"> info@shrivaishyagupta.com</a><br />
+	<a href="tel:+91-9630781768">+91-9630781768</a> श्री राहुल गुप्ता <br /> <a href="tel:+91-9039765665">+91-9039765665</a> &#2358;&#2381;&#2352;&#2368; &#2332;&#2375;&#2346;&#2368; &#2327;&#2369;&#2346;&#2381;&#8205;&#2340;&#2366;</span></div>
+  </div>
+  <div class="nav">
+    <ul id="menu">
+      <li><a href="Default.aspx">&#2361;&#2379;&#2350;</a></li>
+      <li><a href="Society-vaish-samaj.aspx">&#2360;&#2379;&#2360;&#2366;&#2351;&#2335;&#2368;</a></li>
+      <li><a href="About-vaish-samaj.aspx">&#2357;&#2376;&#2358;&#2381;&#8205;&#2351; &#2360;&#2350;&#2366;&#2332; &#2325;&#2375; &#2348;&#2366;&#2352;&#2375; &#2350;&#2375;</a></li>
+      <li><a href="Members.aspx">&#2360;&#2342;&#2360;&#2381;&#8205;&#2351;</a></li>
+      <li><a href="Member-ragistration.aspx">&#2360;&#2342;&#2360;&#2381;&#8205;&#2351; &#2352;&#2332;&#2367;&#2360;&#2381;&#8205;&#2335;&#2381;&#2352;&#2375;&#2358;&#2344;</a></li>
+      <li><a href="Girls-and-boys-marriage-ragistration.aspx">&#2351;&#2369;&#2357;&#2325;/&#2351;&#2369;&#2357;&#2340;&#2368; &#2357;&#2367;&#2357;&#2366;&#2361; &#2352;&#2332;&#2367;&#2360;&#2381;&#8205;&#2335;&#2381;&#2352;&#2375;&#2358;&#2344;</a></li>
+      <li><a href="pic_gallery.aspx">&#2347;&#2379;&#2335;&#2379; &#2327;&#2376;&#2354;&#2367;&#2352;&#2368;</a></li>
+      <li><a href="Video-gallery.aspx">&#2357;&#2368;&#2337;&#2367;&#2323; &#2327;&#2376;&#2354;&#2367;&#2352;&#2368;</a></li>
+      <li><a href="Contact-us-gupta-samaj.aspx">&#2360;&#2306;&#2346;&#2352;&#2381;&#2325; &#2360;&#2370;&#2340;&#2381;&#2352;</a></li>
+      <li><a href="S_Admin/Default.aspx" target="_blank">&#2319;&#2337;&#2350;&#2367;&#2344; &#2354;&#2366;&#2327;&#2367;&#2344;</a></li>
+      
+      <li><a href="#">&#2330;&#2375;&#2325; &#2312;-&#2350;&#2375;&#2354;</a></li>
+    </ul>
+  </div>
+</div>
+<div id="main">
+  <div id="banner" class="clearfix">
+    <div class="bx-wrapper" style="max-width: 100%;">
+      <div class="bx-viewport" style="width: 100%; overflow: hidden; position: relative; height: 100%;">
+        <ul class="bxslider" style="margin: 0px; padding: 0px; width: auto; position: relative;">
+          <li style="float: none; list-style: none; position: absolute; width: 1349px; z-index: 0; display: none;"><img src="slider/slider0.jpg"></li>
+          <li style="float: none; list-style: none; position: absolute; width: 1349px; z-index: 0; display: none;"><img src="slider/slider.jpg"></li>
+          <li style="float: none; list-style: none; position: absolute; width: 1349px; z-index: 0; display: none;"><img src="slider/slider1.jpg"></li>
+          <li style="float: none; list-style: none; position: absolute; width: 1349px; z-index: 0; display: none;"><img src="slider/slider2.jpg"></li>
+          <li style="float: none; list-style: none; position: absolute; width: 1349px; z-index: 0; display: none;"><img src="slider/slider3.jpg"></li>
+          <li style="float: none; list-style: none; position: absolute; width: 1349px; z-index: 0; display: none;"><img src="slider/slider4.jpg"></li>
+          <li style="float: none; list-style: none; position: absolute; width: 1349px; z-index: 50; display: list-item;"><img src="slider/slider5.jpg"></li>
+               
+        </ul>
+      </div>
+      <div class="bx-controls bx-has-pager bx-has-controls-direction">
+        <div class="bx-pager bx-default-pager">
+          <div class="bx-pager-item"><a href="" data-slide-index="0" class="bx-pager-link">1</a></div>
+          <div class="bx-pager-item"><a href="" data-slide-index="1" class="bx-pager-link active">2</a></div>
+        </div>
+        <div class="bx-controls-direction"><a class="bx-prev" href="">Prev</a><a class="bx-next" href="">Next</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="conatainer">
+  <div id="page">
+  
+    <div id="left">
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder>
+    </div>
+   
+    <div id="right">
+      <div class="clearfix"></div>
+      <div class="enquiry">
+        <h6> &#2332;&#2366;&#2344;&#2325;&#2366;&#2352;&#2368; &#2325;&#2375; &#2354;&#2367;&#2319; &#2347;&#2373;&#2366;&#2352;&#2381;&#2350; &#2349;&#2352;&#2375;&#2306;</h6>
+        <div class="book">
+        
+        
+          <form>
+          <iframe src="frmDaanData.aspx" height="300" scrolling="no" width="100%" ></iframe>
+          <%--
+            <input type="hidden" name="query_submit" value="ok">
+            <label> <span>&#2346;&#2370;&#2352;&#2366; &#2344;&#2366;&#2350; &#2360;&#2381;&#8205;&#2346;&#2359;&#2381;&#8205;&#2335; &#2309;&#2325;&#2381;&#2359;&#2352;&#2379;&#2306; &#2350;&#2375; :</span>
+            <input type="text" runat="server" name="fld_name" value="">
+            </label>
+            <label> <span>&#2312;-&#2350;&#2375;&#2354; &#2310;&#2311;&#2337;&#2368; :</span>
+            <input type="text" runat="server" name="fld_email" value="" required="">
+            </label>
+            <label> <span>&#2350;&#2379;&#2348;&#2366;&#2311;&#2354; &#2344;&#2350;&#2381;&#8205;&#2348;&#2352; :</span>
+            <input type="text" runat="server" name="fld_phone" value="">
+            </label>
+            <label> <span>&#2332;&#2367;&#2354;&#2366; :</span>
+            <input type="text" runat="server" name="fld_District" value="">
+            </label>
+            <label> <span>&#2347;&#2368;&#2337;&#2348;&#2376;&#2325; &#2354;&#2367;&#2326;&#2375;&#2306; :</span>
+            <textarea runat="server"  name="fld_query"></textarea>
+            </label>
+            <input class="sendButton" type="submit" runat="server" name="Submit" value="&#2360;&#2348;&#2350;&#2367;&#2335; &#2325;&#2352;&#2375;&#2306;">
+          --%></form>
+        </div>
+      </div>
+      <div class="clearfix"></div>
+	  
+      <div class="List">
+        <h3>&#2340;&#2366;&#2332;&#2366; &#2326;&#2348;&#2352;</h3>
+       <iframe src="News.aspx" height="300" scrolling="no" width="98%" ></iframe>
+      </div>
+      <div class="List">
+        <h3>&#2319;&#2337;&#2357;&#2352;&#2335;&#2366;&#2311;&#2332;&#2350;&#2375;&#2306;&#2344;&#2381;&#8205;&#2335;</h3>
+        <iframe src="advertisement/banner.html" width="100%" height="200px" scrolling="no"></iframe>
+      </div>
+	  </div>
+    </div>
+  </div>
+
+<div> &nbsp;</div>
+<div class="clearfix"></div>
+<div class="clearfix"></div>
+<div class="footer">
+  <div class="conatainer">
+    <p style="text-align:center;">© 2017 Shrikharevaishyagupta.com -  All rights reserved. Best resulaton : 1366X768</p>
+  </div>
+</div>
+<script src="./js/jquery.bxslider.min.js"></script>
+<script type="text/javascript">
+$('.bxslider').bxSlider({
+  mode: 'fade',  auto: true,  infiniteLoop: true,
+ hideControlOnEnd: true,
+});</script>
+<script src="./js/jquery.slicknav.js"></script>
+<script type="text/javascript">
+	$(function(){
+		$('#menu').slicknav();
+	});
+</script>
+</body>
+</html>
+
